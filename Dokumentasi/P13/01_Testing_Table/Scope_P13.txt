@@ -1,0 +1,56 @@
+=====================================
+SCOPE PERTEMUAN 13 - FREEZE SCOPE
+=====================================
+Nama    : Mhd. Abdi Al-Zikra
+NIM     : 2924037
+Tanggal : 30/11/2026
+Project : AR_Final_Project_2924037_Mhd.-Abdi-Al-Zikra
+Scene   : Pertemuan12_ARInteraction
+Device  : Vivo V23 5G (Android)
+
+-------------------------------------
+A. FITUR YANG SUDAH ADA (DARI P11-P12)
+-------------------------------------
+1. Marker detection (OrbitBloom) via AR Tracked Image Manager
+2. Objek 3D (Jeep/Mobil low poly) muncul di atas marker
+3. Tombol Rotate Left  -> ARObjectController.RotateLeft()
+4. Tombol Rotate Right -> ARObjectController.RotateRight()
+5. Tombol Scale Up     -> ARObjectController.ScaleUp()
+6. Tombol Scale Down   -> ARObjectController.ScaleDown()
+7. InfoPanel (judul + deskripsi objek)
+8. Tag ARObject pada child JeepModel (runtime lookup)
+9. Canvas Screen Space - Overlay, 1080x2400 (Vivo V23)
+
+-------------------------------------
+B. FITUR WAJIB UNTUK UAS (TIDAK BOLEH RUSAK)
+-------------------------------------
+[WAJIB] Marker terdeteksi + objek muncul
+[WAJIB] Rotate kiri/kanan bekerja
+[WAJIB] Scale up/down bekerja + dibatasi min/max
+[WAJIB] UI terbaca + 4 tombol dapat ditekan
+[WAJIB] APK dapat diinstal & dibuka tanpa crash
+
+-------------------------------------
+C. KATEGORI PEKERJAAN P13
+-------------------------------------
+PERBAIKAN (BOLEH DILAKUKAN):
+ - Mengisi AudioClip pada AudioSource (feedback belum aktif)
+ - Merapikan jarak antar tombol Scale Up/Down (peer test P12)
+ - Memeriksa physical size marker vs cetakan kertas
+ - Membersihkan warning/error Console sebelum final build
+ - Menghapus asset uji yang tidak terpakai (TestCube, dll)
+
+FITUR BARU (DIBEKUKAN - DILARANG):
+ - Menambah sistem login
+ - Menambah scene baru
+ - Mengganti framework/struktur project
+ - Menambah gesture/touch baru di luar rotate+scale
+
+-------------------------------------
+D. CHECKPOINT AMAN
+-------------------------------------
+Git tag : Before_P13_Testing (sudah di-push ke origin)
+Jika perbaikan merusak project, kembali dengan:
+    git checkout Before_P13_Testing
+
+=====================================

@@ -1,0 +1,25 @@
+=====================================
+TABEL TESTING UTAMA - PERTEMUAN 13
+=====================================
+Nama: Mhd. Abdi Al-Zikra | NIM: 2924037
+Device: Vivo V23 5G
+APK: P12_2924037_Zikra.apk (sebelum finalisasi)
+=====================================
+
+No | Fitur yang diuji | Kondisi uji | Hasil aktual | Status | Perbaikan/tindak lanjut
+---|------------------|-------------|--------------|--------|------------------------
+1  | Marker (Cahaya terang) | Ruangan terang, jarak 30cm | Marker terdeteksi dalam 2 detik, Jeep muncul stabil, posisi pas | LULUS | Tidak ada
+2  | Marker (Cahaya redup) | Lampu dimatikan, brightness laptop 10% | Marker terdeteksi dalam ~3 detik, Jeep muncul stabil, tombol responsif | LULUS | Tidak ada
+3  | Marker (Jarak dekat) | HP ditempel ke marker (~10-15cm) | Marker tetap terdeteksi, objek muncul sangat besar, normal saat dijauhkan | LULUS | Tidak ada
+4  | Marker (Jarak sedang) | Jarak ideal ~30cm | Marker terdeteksi instan, tracking sangat stabil, semua tombol responsif | LULUS | Tidak ada
+5  | Marker (Sudut miring) | Laptop dimiringkan ~60-80 derajat | Marker tetap terdeteksi, Jeep tetap menempel mengikuti kemiringan | LULUS | Tidak ada
+6  | Marker (Tertutup sebagian) | Marker ditutup tangan ~50% | Marker tetap terlacak, Jeep tidak hilang dan posisinya stabil | LULUS | Tidak ada
+7  | Waktu Deteksi | Kamera diarahkan ke marker dari jarak sedang | Muncul dalam < 1 detik, sangat cepat | LULUS | Tidak ada
+8  | Recovery Tracking | Kamera dijauhkan dari marker, lalu diarahkan kembali | Objek muncul kembali secara instan, tidak ada duplikat, posisi tetap pas | LULUS | Tidak ada
+9  | Scale Up/Down | Ditekan >10 kali berturut-turut dengan cepat | Membesar dan mengecil mulus, ada batas maksimal (~3x) dan minimal (~0.2x), objek tidak hilang | LULUS | Tidak ada
+10 | Rotate Left/Right | Ditekan >10 kali berturut-turut dengan cepat | Berputar konsisten, mulus, tidak ada batas (wajar untuk rotasi), posisi tetap di atas marker | LULUS | Tidak ada
+11 | Kombinasi Interaksi | Scale Up 3x -> Rotate Right 3x -> Scale Down 3x -> Rotate Left 3x | Stabil, kembali ke ukuran dan posisi normal, tidak ada glitch | LULUS | Tidak ada
+12 | UI - Kontras Teks | Judul "Jeep AR" dibaca saat background kamera berubah | Teks tetap terbaca jelas, kontras cukup | LULUS | Tidak ada
+13 | UI - Safe Area (Notch) | Judul dan InfoPanel dicek di area punch-hole kamera Vivo V23 | Judul aman, tidak tertutup notch atau status bar | LULUS | Tidak ada
+14 | UI - Area Sentuh Tombol | Keempat tombol ditekan dengan jari di Vivo V23 5G | Enak ditekan, namun Scale Down terlalu mepet bezel bawah sehingga kadang meleset (tetap berhasil) | PERBAIKI | Didokumentasikan di Catatan_Perbaikan sebagai keterbatasan terdokumentasi (tidak diubah agar cepat selesai)
+=====================================
