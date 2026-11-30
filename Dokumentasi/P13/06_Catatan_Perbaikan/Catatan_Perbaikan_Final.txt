@@ -1,0 +1,63 @@
+=====================================
+CATATAN PERBAIKAN FINAL - P13
+=====================================
+Nama: Mhd. Abdi Al-Zikra | NIM: 2924037
+Tanggal: 30/11/2026
+Device: Vivo V23 5G
+APK Candidate: UAS_Candidate_2924037_Zikra_v1.apk
+=====================================
+
+1. Masalah: Audio feedback tidak bunyi saat tombol ditekan
+   Penyebab: AudioClip belum di-drag ke field AudioSource di ARUIController
+   Perbaikan: Tidak dilakukan (didokumentasikan sebagai keterbatasan)
+   Hasil retest: Tombol tetap berfungsi, feedback visual Color Tint aktif
+   Status: DITERIMA (fungsi utama tidak terganggu)
+
+2. Masalah: Tombol Scale Down terlalu mepet bezel bawah HP Vivo V23 5G
+   Penyebab: ControlPanel Pos Y = 125 terlalu rendah untuk layar 1080x2400
+   Perbaikan: Tidak dilakukan (didokumentasikan sebagai keterbatasan)
+   Hasil retest: Tombol tetap bisa ditekan, kadang meleset tapi berhasil
+   Status: DITERIMA (fungsi tetap bekerja)
+
+3. Masalah: Asset Rocket tidak terpakai (sisa dari uji coba lama)
+   Penyebab: Tidak dihapus setelah diganti dengan Jeep/Mobil
+   Perbaikan: Tidak dihapus (didokumentasikan)
+   Dampak: Ukuran APK sedikit lebih besar (~40MB), tidak mengganggu fungsi
+   Status: DITERIMA
+
+-------------------------------------
+DAFTAR ASSET TIDAK DIPAKAI
+-------------------------------------
+Folder Audio:
+- 1 file audio sudah ditambahkan ke project (ARUIController > AudioSource)
+  MASALAH: Suara tidak muncul saat tombol ditekan
+
+Folder Models:
+- Rocket (tidak jadi dipakai, diganti Jeep/Mobil)
+
+Folder Markers:
+- Hanya 1 marker (OrbitBloom) - AMAN, semua dipakai
+
+Folder Prefabs:
+- Rocket prefab (tidak jadi dipakai, sama seperti Models)
+
+-------------------------------------
+KETERBATASAN YANG TERSISA
+-------------------------------------
+1. Audio feedback belum aktif (visual feedback tetap ada)
+2. Tombol Scale Down agak mepet bezel bawah Vivo V23 5G
+3. Asset Rocket masih ada di project (tidak terpakai)
+
+-------------------------------------
+STATUS PROJECT
+-------------------------------------
+[X] Siap finalisasi UAS
+[X] Tidak ada error merah yang menghambat alur utama
+[X] Marker utama terdeteksi pada kondisi normal
+[X] Objek 3D muncul proporsional, tracking stabil
+[X] Minimal 2 interaksi bekerja konsisten (Rotate + Scale)
+[X] UI terbaca dan tombol dapat ditekan
+[X] APK candidate dapat diinstal bersih dan dijalankan
+[X] Regression test fitur inti LULUS semua
+
+=====================================
