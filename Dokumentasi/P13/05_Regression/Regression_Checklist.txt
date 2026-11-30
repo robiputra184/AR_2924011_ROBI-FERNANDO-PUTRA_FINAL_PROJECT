@@ -1,0 +1,25 @@
+=====================================
+REGRESSION CHECKLIST - PERTEMUAN 13
+=====================================
+Nama: Mhd. Abdi Al-Zikra | NIM: 2924037
+APK Candidate: UAS_Candidate_2924037_Zikra_v1.apk
+Metode: Instalasi Bersih (Uninstall versi lama -> Install versi baru)
+=====================================
+
+No | Fitur Inti | Hasil Uji | Status Akhir
+---|------------|-----------|-------------
+1  | Aplikasi dibuka | Berhasil dibuka, tidak crash | LULUS
+2  | AR session/kamera | Kamera aktif, tidak hitam | LULUS
+3  | Deteksi marker | Marker OrbitBloom terdeteksi < 1 detik | LULUS
+4  | Tracking objek | Jeep muncul proporsional, stabil | LULUS
+5  | Interaksi 1 (Rotate) | Rotate Left/Right bekerja mulus | LULUS
+6  | Interaksi 2 (Scale) | Scale Up/Down bekerja, ada batas min/max | LULUS
+7  | UI | Judul, deskripsi, dan 4 tombol terbaca & bisa ditekan | LULUS
+8  | Audio/animasi | Audio tidak bunyi (didokumentasikan), feedback visual Color Tint aktif | LULUS (dengan catatan)
+9  | Build/install | APK 40MB, instalasi bersih berhasil | LULUS
+10 | Buka ulang aplikasi | Tutup & buka kembali, marker tetap terdeteksi | LULUS
+
+KESIMPULAN:
+[X] Tidak ada REGRESSION (fitur lama tidak ada yang rusak).
+[X] Project siap untuk finalisasi UAS.
+=====================================
