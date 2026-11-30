@@ -6,9 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 0
     path: Assets/Scenes/Pertemuan09_ARSetup.unity
     guid: 08802f9f4c3422c47a9cc617e1716cb6
   - enabled: 1
